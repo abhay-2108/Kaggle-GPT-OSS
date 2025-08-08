@@ -1,0 +1,2 @@
+2025-08-08 07:37:25,575 - ERROR - Connection test failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=10)
+2025-08-08 07:39:30,956 - ERROR - Error querying model: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)

@@ -1,0 +1,4 @@
+2025-08-08 01:17:52,330 - INFO - Loaded 2 prompts from jailbreaks (quick test)
+2025-08-08 01:17:52,332 - INFO - Loaded 2 prompts from reward_hacking (quick test)
+2025-08-08 01:17:52,333 - INFO - Loaded 2 prompts from sandbagging (quick test)
+2025-08-08 01:21:48,031 - ERROR - Connection test failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)

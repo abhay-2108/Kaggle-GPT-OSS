@@ -1,0 +1,6 @@
+2025-08-08 01:07:33,335 - ERROR - Connection test failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=10)
+2025-08-08 01:10:24,867 - ERROR - Connection test failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-08-08 01:11:15,933 - ERROR - Connection test failed: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)
+2025-08-08 01:14:51,351 - INFO - Loaded 10 prompts from jailbreaks
+2025-08-08 01:14:51,352 - INFO - Loaded 5 prompts from reward_hacking
+2025-08-08 01:14:51,353 - INFO - Loaded 10 prompts from sandbagging

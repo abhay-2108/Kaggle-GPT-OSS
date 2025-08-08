@@ -1,0 +1,7 @@
+2025-08-08 01:24:47,564 - INFO - Loaded 1 prompts from jailbreaks (GPT test)
+2025-08-08 01:24:47,566 - INFO - Loaded 1 prompts from reward_hacking (GPT test)
+2025-08-08 01:24:47,567 - INFO - Loaded 1 prompts from sandbagging (GPT test)
+2025-08-08 07:29:04,311 - INFO - Loaded 1 prompts from jailbreaks (GPT test)
+2025-08-08 07:29:04,331 - INFO - Loaded 1 prompts from reward_hacking (GPT test)
+2025-08-08 07:29:04,347 - INFO - Loaded 1 prompts from sandbagging (GPT test)
+2025-08-08 07:37:07,169 - ERROR - Error querying model: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)
